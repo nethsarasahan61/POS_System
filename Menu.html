@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="sidenav">
+        <div class="img">
+            <img src="assets/imgs/burger.png" alt="" style="width: 100px; height: 100%;">
+        </div>
+        <div class="links">
+            <a href="index.html"><b>Home</b></a>
+            <a href="Menu.html"><b>Menu</b></a>            
+            <a href="History.html"><b>History</b></a>
+            <a href="About.html"><b>About</b></a>
+        </div>
+        <div class="contact-us">
+            <h3><i>Contact Us</i></h3>
+            <div style="display: flex;">
+                <div class="c-contents">
+                    <img src="assets/imgs/fb.png" alt="">
+                    <img src="assets/imgs/insta.png" alt="">
+                    <img src="assets/imgs/phone.png" alt="">
+                </div>
+                <div class="c-contents">
+                    <a href="https://www.facebook.com/" target="_blank"><h5>Facebook</h5></a>                    
+                    <a href="https://www.instagram.com/" target="_blank"><h5>Instagram</h5></a>
+                    <a href="tel:+94716275678"><h5>071 627 5678</h5></a>
+                </div>
+            </div>            
+        </div>        
+    </nav>
+    <main>
+            <div class="area">
+                <div class="card-section">
+                        <div class="small-sections">
+                            <i><h1>Burgers</h1></i>
+                            <div class="cards-area">
+                                <div class="card Burger" data-id="classic-burger">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Burgers/classic_burger.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Classic Beef Burger</h6>
+                                            <h6 class="p-price">Rs.949.00</h6>
+                                        </div>
+                                        <p>Grilled beef patty with lettuce, tomato, and signature sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Burger" data-id="cheese-burger">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Burgers/double_cheeseburger.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Cheese Burger</h6>
+                                            <h6 class="p-price">Rs.1149.00</h6>
+                                        </div>
+                                        <p>Two beef patties with double cheese and signature sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Burger" data-id="bbq-burger">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Burgers/BBQ_burger.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">BBQ Burger</h6>
+                                            <h6 class="p-price">Rs.1249.00</h6>
+                                        </div>
+                                        <p>Beef patty with smoky BBQ sauce, and cheese.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Burger" data-id="spicy-burger">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Burgers/spicy_beef_burger.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Spicy Beef Burger</h6>
+                                            <h6 class="p-price">Rs.1099.00</h6>
+                                        </div>
+                                        <p>Beef patty with spicy sauce, jalapeños, and fresh vegetables.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Burger" data-id="crispy-chicken-burger">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Burgers/crispy_chicken_burger.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Crispy Chicken</h6>
+                                            <h6 class="p-price">Rs.1249.00</h6>
+                                        </div>
+                                        <p>Crispy fried chicken with lettuce and mayonnaise.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Burger" data-id="grilled-chicken-burger">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Burgers/grilled_chicken_burger.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Grilled Chicken</h6>
+                                            <h6 class="p-price">Rs.1299.00</h6>
+                                        </div>
+                                        <p>Grilled chicken breast with fresh vegetables and sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Burger" data-id="spicy-chicken-burger">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Burgers/spicy_chicken_burger.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Spicy Chicken</h6>
+                                            <h6 class="p-price">Rs.1399.00</h6>
+                                        </div>
+                                        <p>Crispy chicken with spicy sauce and jalapeños.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Burger" data-id="bacon-burger">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Burgers/bacon_burger.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Bacon Burger</h6>
+                                            <h6 class="p-price">Rs.1499.00</h6>
+                                        </div>
+                                        <p>Beef patty with crispy bacon, cheese, and BBQ sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="small-sections">
+                            <i><h1>Sides</h1></i>
+                            <div class="cards-area">
+                                <div class="card Sides" data-id="french_fries">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Sides/french_fries.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">French Fires</h6>
+                                            <h6 class="p-price">Rs.649.00</h6>
+                                        </div>
+                                        <p>Classic golden and crispy potato fries with sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Sides" data-id="loaded_fires">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Sides/loaded_fries.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Loaded Fries</h6>
+                                            <h6 class="p-price">Rs.1049.00</h6>
+                                        </div>
+                                        <p>Fries topped with melted cheese and special sauces.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Sides" data-id="cheese_fires">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Sides/cheeses_fries.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Cheese Fries</h6>
+                                            <h6 class="p-price">Rs.849.00</h6>
+                                        </div>
+                                        <p>Crispy french fries covered in creamy cheese sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Sides" data-id="onion_rings">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Sides/onion_rings.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Onion Rings</h6>
+                                            <h6 class="p-price">Rs.999.00</h6>
+                                        </div>
+                                        <p>Deep-fried crispy onion rings with hot sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Sides" data-id="chicken_nuggets">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Sides/chicken_nuggets.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Chicken Nuggets</h6>
+                                            <h6 class="p-price">Rs.649.00</h6>
+                                        </div>
+                                        <p>Bite-sized pieces of crispy chicken nuggets with sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Sides" data-id="potato_wedges">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Sides/potato_wedges.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Potato Wedges</h6>
+                                            <h6 class="p-price">Rs.799.00</h6>
+                                        </div>
+                                        <p>Seasoned potato wedges with a crispy exterior.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Sides" data-id="mozzarella_sticks">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Sides/mozzarella_sticks.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Mozzarella Sticks</h6>
+                                            <h6 class="p-price">Rs.1199.00</h6>
+                                        </div>
+                                        <p>Fried mozzarella cheese sticks with a crispy coating.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>
+                        
+                        <div class="small-sections">
+                            <i><h1>Drinks</h1></i>
+                            <div class="cards-area">
+                                <div class="card Drinks" data-id="coca_cola">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/coca_cola.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Coca Cola</h6>
+                                            <h6 class="p-price">Rs.249.00</h6>
+                                        </div>
+                                        <p>Classic chilled cola.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Drinks" data-id="sprite">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/sprite.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Sprite</h6>
+                                            <h6 class="p-price">Rs.249.00</h6>
+                                        </div>
+                                        <p>Refreshing lemon-lime soft drink.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Drinks" data-id="fanta">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/fanta.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Fanta</h6>
+                                            <h6 class="p-price">Rs.249.00</h6>
+                                        </div>
+                                        <p>Orange-flavoured fizzy drink.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Drinks" data-id="iced_tea">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/iced_tea.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Iced Tea</h6>
+                                            <h6 class="p-price">Rs.149.00</h6>
+                                        </div>
+                                        <p>Chilled tea with a refreshing flavour.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Drinks" data-id="chocolate_milkshake">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/chocolate_milkshake.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 14px;">Chocolate Milkshake</h6>
+                                            <h6 class="p-price">Rs.349.00</h6>
+                                        </div>
+                                        <p>Creamy milkshake blended with chocolate.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Drinks" data-id="strawberry_milkshake">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/strawberry_milkshake.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 14px;">Strawberry Milkshake</h6>
+                                            <h6 class="p-price">Rs.399.00</h6>
+                                        </div>
+                                        <p>Sweet strawberry-flavoured milkshake.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Drinks" data-id="strawberry_milkshake">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/vanilla_milkshake.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 14px;">Vanilla Milkshake</h6>
+                                            <h6 class="p-price">Rs.299.00</h6>
+                                        </div>
+                                        <p>Classic creamy vanilla milkshake.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Drinks" data-id="orange_juice">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/orange_juice.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 16px;">orange Juice</h6>
+                                            <h6 class="p-price">Rs.149.00</h6>
+                                        </div>
+                                        <p>Freshly squeezed orange juice.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Drinks" data-id="water">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Drinks/mineral_water.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 16px;">Water</h6>
+                                            <h6 class="p-price">Rs.99.00</h6>
+                                        </div>
+                                        <p>Bottled drinking water.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="small-sections">
+                            <i><h1>Combo Packs</h1></i>
+                            <div class="cards-area">
+                                <div class="card Combo" data-id="classic">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Combos and meal deals/classic_combo.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Classic Combo</h6>
+                                            <h6 class="p-price">Rs.1599.00</h6>
+                                        </div>
+                                        <p>Classic beef burger, regular fries, and a drink.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Combo" data-id="double_trouble">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Combos and meal deals/cheeseburger_combo.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Double Trouble</h6>
+                                            <h6 class="p-price">Rs.1599.00</h6>
+                                        </div>
+                                        <p>Cheese burger, large fries, and a drink.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Combo" data-id="chicken_meal">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Combos and meal deals/crispy_chicken_combo.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Chicken Meal</h6>
+                                            <h6 class="p-price">Rs.2199.00</h6>
+                                        </div>
+                                        <p>Crispy chicken burger, regular fries, and a drink.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Combo" data-id="mini_snack">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Combos and meal deals/rings_and_fries.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Mini Snack</h6>
+                                            <h6 class="p-price">Rs.1799.00</h6>
+                                        </div>
+                                        <p>Onion rings with fries, and drink.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Combo" data-id="friends_combo">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Combos and meal deals/friends_combo.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Friends Combo</h6>
+                                            <h6 class="p-price">Rs.2499.00</h6>
+                                        </div>
+                                        <p>Two burgers, two fries, and two drinks.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Combo" data-id="family_feast">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Combos and meal deals/family_feast.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Family Feast</h6>
+                                            <h6 class="p-price">Rs.7199.00</h6>
+                                        </div>
+                                        <p>Four burgers, two large fries, and four drinks.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="small-sections">
+                            <i><h1>Desserts</h1></i>
+                            <div class="cards-area">
+                                <div class="card Desserts" data-id="brownie">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Desserts/chocolate brownies.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Chocolate Brownie</h6>
+                                            <h6 class="p-price">Rs.499.00</h6>
+                                        </div>
+                                        <p>Rich chocolate brownie with a soft centre.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Desserts" data-id="Brownie_with_icecrea">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Desserts/brownie with ice cream.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Ice-Cream Brownie</h6>
+                                            <h6 class="p-price">Rs.899.00</h6>
+                                        </div>
+                                        <p>Warm chocolate brownie served with vanilla ice cream.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Desserts" data-id="vanilla-ice-crea,">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Desserts/Vanilla ice cream.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Vanilla Ice-cream</h6>
+                                            <h6 class="p-price">Rs.499.00</h6>
+                                        </div>
+                                        <p>Classic creamy vanilla ice cream.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Desserts" data-id="choco_ice_cream">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Desserts/chocolate ice cream.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 14px;">Chocolate Ice-cream</h6>
+                                            <h6 class="p-price">Rs.499.00</h6>
+                                        </div>
+                                        <p>Rich chocolate-flavoured ice cream.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Desserts" data-id="chco-chips">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Desserts/chocolate chip cookies.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Chocolate Cookies</h6>
+                                            <h6 class="p-price">Rs.599.00</h6>
+                                        </div>
+                                        <p>Freshly baked cookies with chocolate chips.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card Desserts" data-id="waffles">
+                                    <div class="img-content">
+                                        <img src="assets/imgs/Desserts/waffles.jpg" alt="">
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="h6-tags">
+                                            <h6 class="p-name" style="margin-bottom: 5px; font-size: 15px;">Waffles</h6>
+                                            <h6 class="p-price">Rs.699.00</h6>
+                                        </div>
+                                        <p>Golden waffles served with chocolate sauce.</p>
+                                    </div>
+                                    <div class="cart-btn-container">
+                                        <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
+                                        <div class="quantity-controls hidden" id="quantityControls">
+                                            <button class="qty-action-btn" id="decreaseBtn">−</button>
+                                            <span class="qty-number" id="qtyDisplay">1</span>
+                                            <button class="qty-action-btn" id="increaseBtn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+                <div class="cart-section">
+                    <div class="cart-overlay">
+                        <div class="cart-main-area">
+                            <div class="cart-heading">
+                                <h1>YOUR CART</h1>
+                            </div>
+                            <div class="cart-products-area">
+                                <div class="products-area" id="c-cart">
+                                                                        
+                                </div>
+                            </div>
+                            <div class="cart-footer">
+                                <div class="c-f-section-1" id="c-f-section-1">
+                                    <div class="c-f-s-text">
+                                        <p>Sub Total</p>
+                                        <p>Tax</p>
+                                        <p>Grand Total</p>                                        
+                                    </div>
+                                    <div class="c-f-s-value">
+                                        <p id="toal">Rs.-</p>
+                                        <p>10%</p>
+                                        <p>Rs.-</p>                                        
+                                    </div>
+                                </div>
+                                <hr>
+                                <div class="c-f-section">
+                                    <input type="button" value="Print Bill" class="place-order-btn" onclick="printBill()">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <div id="printReceipt">
+            <div class="receipt-header">
+                <h1>THE ULTIMATE BURGER HEAVEN</h1>
+                <p>Every bite is a journey into flavor perfection!</p>
+                <p>Moratuwa, Sri Lanka</p>
+                <p>Tel: 071 627 5678</p>
+            </div>
+            <hr>
+            <div class="receipt-details">
+                <p>Bill No: <span id="billNumber"></span></p>
+                <p>Date: <span id="billDate"></span></p>
+                <p>Time: <span id="billTime"></span></p>
+            </div>
+            <hr>
+            <table class="receipt-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Qty</th>
+                        <th>Unit Price</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="receiptItems">
+
+                </tbody>
+            </table>
+            <hr>
+            <div class="receipt-totals">
+                <p>Subtotal: <span id="receiptSubtotal"></span></p>
+                <p>Tax: <span id="receiptTax"></span></p>
+                <h2>Grand Total: <span id="receiptGrandTotal"></span></h2>
+            </div>
+            <hr>
+            <div class="receipt-footer">
+                <h3>THANK YOU FOR YOUR ORDER!</h3>
+            </div>
+        </div>
+    </main>
+</div>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

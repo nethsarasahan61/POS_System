@@ -3,11 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Homepage</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    
+    <nav class="sidenav">
+        <div class="img">
+            <img src="assets/imgs/burger.png" alt="" style="width: 100px; height: 100%;">
+        </div>
+        <div class="links">
+            <a href="index.html"><b>Home</b></a>
+            <a href="Menu.html"><b>Menu</b></a>
+            <a href="History.html"><b>History</b></a>
+            <a href="About.html"><b>About</b></a>
+        </div>
+        <div class="contact-us">
+            <h3><i>Contact Us</i></h3>
+            <div style="display: flex;">
+                <div class="c-contents">
+                    <img src="assets/imgs/fb.png" alt="">
+                    <img src="assets/imgs/insta.png" alt="">
+                    <img src="assets/imgs/phone.png" alt="">
+                </div>
+                <div class="c-contents">
+                    <a href="https://www.facebook.com/" target="_blank"><h5>Facebook</h5></a>                    
+                    <a href="https://www.instagram.com/" target="_blank"><h5>Instagram</h5></a>
+                    <a href="tel:+94716275678"><h5>071 627 5678</h5></a>
+                </div>
+            </div>            
+        </div>        
+    </nav>
+    <main>
+            <div class="m-h-section">
+                <div class="m-h-section-p">
+                    <h1>THE ULTIMATE BURGER HEAVEN</h1>
+                    <p>Welcome to our Burger Paradise, where every bite is a journey into flavor perfection indulge in a smyphony of premium ingredients, expertly creafted patties, and mouthwatering sauces.</p>
+                    <div class="h-btn-panel">
+                        <input type="button" value="Order Now" class="btn-view-menu" onclick="openMenuOnPress()">
+                    </div>
+                </div>
+                <div class="m-h-section-img">
+                    <img src="assets/imgs/burger_main.png" alt="" style="height: 550px; width: auto; margin-left: 60px;">
+                </div>
+            </div>
+    </main>
+</div>
     <script src="assets/js/app.js"></script>
 </body>
 </html>
