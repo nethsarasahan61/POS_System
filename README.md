@@ -26,7 +26,33 @@ The Burger POS System is a web application developed to simplify restaurant orde
 
 ## 📸 Screenshots
 
-<!-- Add your project screenshots here -->
+### 🏠 Homepage
+The main landing page of the Burger POS System.
+
+![Homepage](screenshots/homepage.png)
+
+### 🍔 Product Categories & Menu
+Browse products organized into different food categories.
+
+![Menu](screenshots/category_1.png)
+![Menu](screenshots/category_2.png)
+![Menu](screenshots/category_3.png)
+
+### 🛒 Shopping Cart
+Add products, adjust quantities, remove items, and view order totals.
+
+![Shopping Cart](screenshots/cart.png)
+
+### 🧾 Receipt Generation
+Generate printable A4 receipts for completed orders.
+
+![Receipt](screenshots/bill.png)
+
+### 📋 Order History
+View previously placed customer orders.
+
+![Order History](screenshots/order_history.png)
+
 
 ## 🌐 Live Demo
 
